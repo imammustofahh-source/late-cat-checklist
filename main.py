@@ -6,7 +6,7 @@ a culprit, a sequence and a title instead of just 'the cat did it'.
 import os
 from pathlib import Path
 
-ENTRY = "My cat sat on my keys, then my phone, then me, checking items off a list titled 'Not Today.'"
+ENTRY = "My cat sat on my keys, then my phone, then me, calmly checking items off a list titled 'Not Today.'"
 assert len(ENTRY) <= 120
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
